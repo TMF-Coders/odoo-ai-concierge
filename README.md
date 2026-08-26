@@ -1,6 +1,6 @@
 # AI Concierge (Odoo Copilot) powered by Google ADK
 
-This application transforms Odoo 18 by embedding a conversational, action-oriented AI Assistant directly into the user interface. Powered by the **Google Agent Development Kit (ADK)** and the Gemini model family.
+This application transforms Odoo 19 by embedding a conversational, action-oriented AI Assistant directly into the user interface. Powered by the **Google Agent Development Kit (ADK)** and the Gemini model family.
 
 ## Features
 - **Native Odoo Experience:** A floating OWL Chat component always available in the Systray.
